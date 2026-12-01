@@ -1,0 +1,9 @@
+Folder ini berisi library pendukung BankSampahKu.jar.
+
+Jika BankSampahKu.jar dibuat ulang dengan build-release.bat / build-release.sh,
+driver MySQL sudah ikut DI DALAM jar dan file connector di folder ini disalin otomatis sebagai cadangan.
+
+Jika memakai BankSampahKu.jar apa adanya, salin mysql-connector-j-x.x.x.jar (versi 8.0.33 - 9.5.0)
+ke folder ini, lalu jalankan dari folder release:
+
+    java -jar BankSampahKu.jar

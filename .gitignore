@@ -1,0 +1,14 @@
+# hasil kompilasi
+bin/
+build/
+out/
+*.class
+
+# IDE
+.idea/
+*.iml
+nbproject/private/
+
+# OS
+.DS_Store
+Thumbs.db
